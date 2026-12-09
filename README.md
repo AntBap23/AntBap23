@@ -1,99 +1,48 @@
 <h1 align="center">Anthony Baptiste</h1>
 
-<h3 align="center">
-Product • Experimentation • Analytics • AI
-</h3>
+<p align="center"><strong>Product Analytics · Experimentation · Applied AI</strong></p>
+
+<p align="center">I build and analyze digital products, connecting clear measurement with useful applications and evidence-backed decisions.</p>
 
 <p align="center">
-Building and analyzing digital products through experimentation, product analytics, and AI.
-</p>
-
-<p align="center">
-<a href="https://anthony-baptiste.com">Portfolio</a> •
+<a href="https://anthony-baptiste.com">Portfolio</a> ·
 <a href="https://linkedin.com/in/anthony-baptiste00">LinkedIn</a>
 </p>
 
----
+## What I work on
 
-## About
+My projects connect product questions to implementation and analysis: define the workflow, collect the right data, inspect the evidence, and communicate a decision.
 
-I'm a product and experimentation analyst focused on using **data, experimentation, and AI to improve digital products**.
+- **Experimentation:** A/B test analysis, conversion measurement, uncertainty, and decision readouts.
+- **Product and research workflows:** AI-assisted research applications, grounded support, and human review.
+- **Analytics engineering:** Python/SQL pipelines, data quality, dimensional modeling, and BI-ready datasets.
 
-My work and projects focus on:
+## Featured projects
 
-* A/B testing and experimentation
-* Product and growth analytics
-* AI-powered product experiences
-* Analytics and data engineering
-* AI agents and automation
+| Project | What to explore |
+| --- | --- |
+| [Fieldwork — Product Analytics & Experimentation](https://github.com/AntBap23/product-experimentation-copilot) | Instrumented demo storefront, PostHog/Supabase source comparisons, bounded AI investigations, and editable experiment readouts |
+| [Qualitative AI Interview Studio](https://github.com/AntBap23/Qualitative-AI-Studio) | Study-scoped protocols, interview simulations, transcript comparison, and structured research workflows |
+| [Customer Ticket Agent](https://github.com/AntBap23/customer-ticket-agent) | Grounded product support, deterministic triage, ticket ownership, and human handoff |
+| [HAVI × NIU Forecasting](https://github.com/AntBap23/Havi-Hackathon-2026) | Second-place team forecasting project with baseline comparisons and time-based validation |
+| [Ecommerce A/B Test Analysis](https://github.com/AntBap23/Ecommerce-Analysis) | PostgreSQL/Python analysis connecting conversion estimates and confidence intervals to a rollout recommendation |
 
----
+Each README describes the implemented scope, supporting artifacts, and relevant limitations.
 
-## Tech
+## More work
 
-**Product & Experimentation**
-A/B Testing • Experiment Design • Product Metrics • Adobe Analytics • Customer Journey Analytics
+- [Enterprise Operations Intelligence](https://github.com/AntBap23/Enterprise_BI_Project_Repo): Python cleaning and validation, PostgreSQL, and dbt dimensions and facts.
+- [AI in Qualitative Research](https://github.com/AntBap23/Qualitive-AI-Research): research presentation and poster.
+- [HAVI Data Visualization Competition](https://github.com/AntBap23/Data-Viz-Hackathon-NIU): first-place supply chain visualization project.
 
-**Data**
-Python • SQL • PostgreSQL • dbt • BigQuery • Pandas
+## Tools
 
-**AI & Engineering**
-OpenAI APIs • RAG • LLM Evaluation • MCP • n8n • FastAPI • Docker • GCP
+**Analytics and experimentation:** Python, SQL, pandas, statistical testing, product metrics, Adobe Analytics, Customer Journey Analytics.
 
----
+**Data systems:** PostgreSQL, dbt, BigQuery, data modeling, BI.
 
-## Featured Work
+**Applied AI and applications:** OpenAI APIs, FastAPI, TypeScript/JavaScript, RAG design, LLM workflows, Docker, GCP.
 
-### [Qualitative AI Studio](https://github.com/AntBap23/Qualitative-AI-Studio)
+## Current interests
 
-AI-assisted qualitative research platform exploring how LLMs can support interview analysis, research workflows, and insight generation.
-
-**Focus:** AI Product Development • Qualitative Research • LLM Workflows • Research Automation
-
----
-
-### [Qualitative AI Research](https://github.com/AntBap23/Qualitive-AI-Research)
-
-Research exploring the use of generative AI in qualitative analysis and how AI-generated insights compare with traditional research approaches.
-
-Awarded **Second Place** at Northern Illinois University's undergraduate research conference.
-
-[View Research Award](https://www.niu.edu/engaged-learning/conferences/awards/index.shtml?utm_source=chatgpt.com)
-
-**Focus:** Generative AI • Research • LLM Evaluation • Data Analysis
-
----
-
-### [Ecommerce Experimentation](https://github.com/AntBap23/Ecommerce-Analysis)
-
-End-to-end ecommerce experimentation and product analytics project exploring conversion, revenue, customer behavior, segmentation, and statistical testing.
-
-**Focus:** A/B Testing • Product Analytics • Experiment Design • Statistical Analysis
-
----
-
-### [HAVI Hackathon 2026](https://github.com/AntBap23/Havi-Hackathon-2026)
-
-Data and analytics solution developed under real-world business constraints during the HAVI Hackathon.
-
-Hackathon-winning project focused on applying analytics, forecasting, and business decision-making to a real operational challenge.
-
-[Read the HAVI Hackathon Article](https://cob.news.niu.edu/2026/04/17/students-perform-under-real-world-pressure-during-havi-hackathon/)
-
-**Focus:** Forecasting • Analytics • Machine Learning • Business Decision Making
-
----
-
-### [Enterprise Analytics Engineering](https://github.com/AntBap23/Enterprise_BI_Project_Repo)
-
-Enterprise-style retail analytics pipeline using Python, PostgreSQL, dbt, dimensional modeling, analytics marts, and BI reporting.
-
-**Focus:** Analytics Engineering • Data Modeling • SQL • dbt • Business Intelligence
-
----
-
-## Currently Building
-
-Exploring how **experimentation systems, AI agents, product analytics, and LLM evaluation** can help teams build, measure, and improve better products.
-
-
+Building experimentation systems, AI-assisted workflows, and analytics tools that make their evidence and decision boundaries easy to inspect.
